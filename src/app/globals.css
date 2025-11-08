@@ -35,6 +35,39 @@ a {
   text-decoration: none;
 }
 
+.header {
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+.main-content {
+  flex-grow: 1;
+  padding: 1rem;
+}
+
+.footer {
+  background-color: #f1f1f1;
+  padding: 1rem;
+  text-align: center;
+  margin-top: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  padding: 0.5rem 0;
+}
+
+.nav-link {
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;

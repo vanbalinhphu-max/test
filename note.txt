@@ -1,0 +1,15 @@
+URL
+path
+route
+segment
+
+useRouter từ next/navigation
+useRouter chỉ sử dụng được client component (use client)
+
+router = useRouter()
+
+router.push('/path'): điều hướng đến 1 route mới (người dùng có thể back về)
+router.replace('/path'): điều hướng tới 1 route mới nhưng không thể back về route trước đó
+router.back(): quay về trang trước đó
+router.forward(): đi đến trang tiếp theo
+router.refresh(): reload trang
